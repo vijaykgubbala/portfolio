@@ -139,6 +139,11 @@ export const certifications = [
   { name: "Azure Solutions Architect Expert", issuer: "Microsoft Certified", date: "" },
   { name: "TOGAF 9", issuer: "The Open Group", date: "Jul 2022" },
   { name: "Okta Certified Professional", issuer: "Okta", date: "Dec 2023 – Dec 2025" },
+  {
+    name: "Certificate of Appreciation — Guest Session on Locally-Hosted LLMs",
+    issuer: "Kennesaw State University, College of Computing and Software Engineering",
+    date: "2026",
+  },
 ];
 
 export type Project = {

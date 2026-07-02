@@ -10,7 +10,7 @@ export const profile = {
 };
 
 export const summary =
-  "Application Architect with 22 years in .NET enterprise systems and hands-on GenAI platform delivery — rare combination of legacy modernization leadership (Strangler Fig at scale) and production AI engineering (RAG, FAISS, LLM pipelines with 97% efficiency gains). Certified Azure Solutions Architect Expert (AZ-305) and TOGAF 9 practitioner with deep Okta IAM and DevOps/IaC ownership. Creator of the AI-Driven Development Life Cycle (AIDLC) — a human-directed, AI-accelerated engineering methodology proven in production across 16-application enterprise estates. Targeting Senior Architect, Staff Engineer, or AI-enabled .NET Lead roles in enterprise or product environments.";
+  "Application Architect and AI Engineer with 22 years across software development, technical leadership, healthcare and insurance systems, legal process automation, enterprise modernization, cloud migration, and AI-enabled product engineering — a rare combination of legacy modernization leadership (Strangler Fig at scale) and production AI engineering (RAG, FAISS, LLM pipelines with 97% efficiency gains). Career began in technology education, teaching programming and data structures, followed by two decades of hands-on delivery and leadership spanning healthcare claims automation, legal workflow systems, and large-scale enterprise modernization. Certified Azure Solutions Architect Expert (AZ-305) and TOGAF 9 practitioner with deep Okta IAM and DevOps/IaC ownership. Creator of the AI-Driven Development Life Cycle (AIDLC) — a human-directed, AI-accelerated engineering methodology proven in production across 16-application enterprise estates. Targeting Senior Architect, Staff Engineer, or AI-enabled .NET Lead roles in enterprise or product environments.";
 
 export const highlights = [
   { value: "22", label: "Years in Enterprise .NET" },
@@ -57,6 +57,7 @@ export const skillGroups = [
       "LINQ",
       "Dapper",
       "ADO.NET",
+      "WCF",
       "REST APIs",
       "Python",
     ],
@@ -118,6 +119,18 @@ export const skillGroups = [
       "T-SQL",
     ],
   },
+  {
+    title: "Domain Expertise",
+    items: [
+      "Healthcare & HIPAA-Aware Systems",
+      "Medical Claims (CMS-1500, UB-04, EDI X12 837)",
+      "Insurance",
+      "Legal Process Outsourcing (LPO)",
+      "SOX Compliance",
+      "Electronics Manufacturing",
+      "Camp & Education SaaS",
+    ],
+  },
 ];
 
 export const certifications = [
@@ -148,6 +161,8 @@ export const experience: ExperienceEntry[] = [
     company: "Campminder LLC",
     role: "Application Architect",
     period: "Aug 2025 – Present",
+    context:
+      "Modernizing a large SaaS platform used by summer camps to manage registrations, parent/student portals, health and allergy information, staff recruitment, bunk management, activity scheduling, and day-to-day camp operations.",
     projects: [
       {
         title: "AI-Driven Modernization of 16-Application Enterprise Estate",
@@ -185,6 +200,8 @@ export const experience: ExperienceEntry[] = [
     company: "Advanced Energy LLC",
     role: "Sr. AI Engineer",
     period: "Jul 2024 – Aug 2025",
+    context:
+      "First U.S.-based role after relocating on an H1B visa in July 2024, building on graduate coursework in Data Science (started Aug 2023) to pivot from enterprise architecture into applied AI engineering.",
     projects: [
       {
         title: "Production AI Platform — LLM-Orchestrated Product Recommendation & Visual Cross-Reference",
@@ -224,10 +241,10 @@ export const experience: ExperienceEntry[] = [
     context: "Global electronics manufacturer (~$2B revenue); engaged as Application Architect across three concurrent enterprise initiatives",
     projects: [
       {
-        title: "Centralized Enterprise Document Management & Discovery Platform",
+        title: "TechPoint — Centralized Enterprise Document Management & Discovery Platform",
         role: "Application Architect",
         bullets: [
-          "Architected a unified document management portal integrating Webdam and SharePoint — defining integration patterns, metadata schema, and service boundaries — enabling metadata-driven discovery and seamless document access for 500+ enterprise users across business units.",
+          "Designed and built TechPoint, a unified document access platform integrating Webdam and SharePoint behind a single user-facing application — so users could find and access content without needing to know which backend system stored it — defining integration patterns, metadata schema, and service boundaries for 500+ enterprise users across business units.",
           "Designed scalable .NET Core 6 backend services and enforced architectural standards through structured code reviews; improved testability by introducing test seams, unit tests, and regression coverage across critical paths — reducing defect exposure in production deployments.",
           "Standardized application configuration and deployment using Azure App Configuration and Azure DevOps CI/CD pipelines across dev/staging/prod environments — eliminating environment-specific configuration drift.",
           "Owned Azure App Services topology and authentication architecture — implemented Okta SSO with OAuth2/OIDC securing access across applications and user groups, delivering a secure, SOX-compliant, modular cloud-native solution.",
@@ -291,15 +308,26 @@ export const experience: ExperienceEntry[] = [
     context: "IT consulting engagement; embedded architect at Littelfuse for the duration, subsequently absorbed directly by client upon project success.",
     projects: [
       {
+        title: "Enterprise Client Projects — E-Commerce, Desktop Monitoring & Business Analysis",
+        role: "Software Developer / Business Analyst",
+        bullets: [
+          "Delivered an e-commerce platform for Yamaha, a desktop monitoring system, and multiple business analysis applications — building a reputation for taking ownership of difficult, high-risk projects and stabilizing client relationships under pressure.",
+          "Combined hands-on full-stack development with client-facing business analysis, translating ambiguous requirements into delivered features across multiple concurrent enterprise engagements.",
+        ],
+        technologies: ["ASP.NET", "C#", ".NET Framework", "SQL Server", "JavaScript"],
+      },
+      {
         title: "LFBC — Centralized Web Application for RFQs, NBOs & Product Document Access",
         role: "Application Architect",
         bullets: [
           "Led end-to-end modernization of the LFBC platform — migrating from on-premises to Azure using cloud-native principles and the Strangler Fig pattern to incrementally modernize legacy modules with zero business disruption.",
+          "Migrated legacy authentication to Okta, implementing RBAC and event-driven synchronization from Okta back into the application to keep roles and access continuously in sync — replacing a static, manually maintained permissions model.",
+          "Designed the target Azure architecture spanning App Gateway, App Services, SQL Server, and Azure Functions, with Application Insights for telemetry — establishing the cloud-native foundation for the platform's continued modernization.",
           "Applied Domain-Driven Design (DDD) to extract bounded contexts and decompose anti-patterns, achieving a hybrid outcome where independently deployable services were extracted for high-change domains while the stable core remained a well-structured monolith.",
           "Drove .NET modernization by identifying anti-patterns, defining service boundaries, and aligning refactoring decisions to business value delivery milestones in collaboration with cross-functional stakeholders.",
-          "Strengthened platform security with Okta SSO integration and optimized SQL Server stored procedures for improved query performance and reliability.",
+          "Built Azure Data Factory pipelines to move SAP master data into the platform, and tuned SQL Server stored procedures and queries to resolve production performance issues.",
           "Enhanced performance, reliability, and observability through async programming, lazy loading, and SQL tuning, using Application Insights for Azure-native telemetry and Datadog for infrastructure-level monitoring.",
-          "Implemented layered automated testing strategies integrated with Azure DevOps CI/CD pipelines, enforcing quality gates at each modernization phase.",
+          "Implemented layered automated testing strategies integrated with Azure DevOps CI/CD pipelines (Git, Jenkins, Artifactory, Octopus Deploy), enforcing quality gates at each modernization phase.",
           "Led and mentored the development team through modernization delivery — conducting code reviews, enforcing architectural standards, and aligning technical execution with business delivery milestones.",
           "Maintained SOX compliance through structured change management, audit trail controls, and architectural documentation with trade-off justifications reviewed by compliance stakeholders.",
         ],
@@ -311,6 +339,13 @@ export const experience: ExperienceEntry[] = [
           "Vue.js",
           "Azure SQL Server",
           "Okta",
+          "RBAC",
+          "Azure App Gateway",
+          "Azure App Services",
+          "Azure Functions",
+          "Application Insights",
+          "Azure Data Factory",
+          "SAP",
           "Azure DevOps",
           "Jenkins",
           "GitLab",
@@ -332,17 +367,92 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
-    company: "Zavata Pvt Ltd · Coretree Pvt Ltd · I&A International · Symphony Software",
-    role: "Tech Lead & Software Developer",
-    period: "2002 – 2010",
+    company: "Symphony Software",
+    role: "Team Lead",
+    period: "~2008 – 2010",
+    context: "Supported U.S.-based healthcare clients; dates approximate.",
     projects: [
       {
-        title: "Earlier Career",
-        role: "Tech Lead & Software Developer",
+        title: "Health Assessment, Coaching & Chronic Care Management Platforms",
+        role: "Team Lead",
         bullets: [
-          "Led development teams of 5–10 across healthcare, insurance, legal, and productivity domains — delivering HIPAA-compliant EDI healthcare claims conversion (X12 837, 5,000+ daily claims), expatriate insurance enrollment with banking integration, chronic care management and employee wellness platforms (eCare, CCM), legal email archival systems, and enterprise timesheet tooling.",
+          "Managed and supported healthcare platforms for U.S.-based clients, including health assessment, coaching, and chronic care management systems (eCare, CCM).",
+          "Led a team responsible for support, enhancements, and platform stability.",
+          "Built analytics solutions to analyze population health data by age, gender, diagnosis, treatment patterns, and other dimensions — strengthening experience in healthcare analytics, patient data platforms, compliance-sensitive systems, and data-driven decision support.",
         ],
-        technologies: ["ASP.NET", ".NET", "C#", "VB6", "SQL Server"],
+        technologies: ["ASP.NET", "C#", "SQL Server", "Reporting & Analytics"],
+      },
+    ],
+  },
+  {
+    company: "I&A International",
+    role: "Team Lead",
+    period: "~2007 – 2008",
+    context: "Legal process outsourcing (LPO) domain; dates approximate.",
+    projects: [
+      {
+        title: "Document Review Productivity & Case Workflow Automation",
+        role: "Team Lead",
+        bullets: [
+          "Led a team building systems to track document review productivity, work allocation, case-related document identification, and operational performance.",
+          "Created integrations and plugins for Novell GroupWise to help legal staff classify and organize case-related emails more effectively — extending automation into legal workflow and enterprise productivity systems.",
+        ],
+        technologies: ["Novell GroupWise", "SQL Server", ".NET"],
+      },
+    ],
+  },
+  {
+    company: "Coretree Pvt Ltd",
+    role: "Software Developer / Team Lead",
+    period: "~2005 – 2007",
+    context: "Dates approximate.",
+    projects: [
+      {
+        title: "Healthcare & Insurance Platforms",
+        role: "Software Developer / Team Lead",
+        bullets: [
+          "Built online insurance purchase applications, claims processing tools, productivity management systems, and analytics platforms, combining hands-on development with team leadership.",
+          "Worked extensively with ASP.NET, C#, ADO.NET, SQL Server, WCF, T-SQL, PDF generation libraries, and enterprise reporting solutions.",
+          "Gained deep experience in HIPAA-aware healthcare systems, operational automation, resource productivity tracking, and management information systems.",
+        ],
+        technologies: ["ASP.NET", "C#", "ADO.NET", "SQL Server", "WCF", "T-SQL"],
+      },
+    ],
+  },
+  {
+    company: "Zavata Pvt Ltd",
+    role: "Team Lead → Software Developer",
+    period: "~2002 – 2005",
+    context:
+      "Healthcare technology; started in medical claims data processing before moving into automation leadership and software development. Dates approximate.",
+    projects: [
+      {
+        title: "Medical Claims Processing, Automation & Team Leadership",
+        role: "Team Lead, Claims Data Processing",
+        bullets: [
+          "Started in medical claims data processing for CMS-1500 and UB-04 forms; technical strength in SQL Server, Java, and VB6 led to rapid promotion into leadership and automation responsibilities.",
+          "Led a team of approximately 50 data entry operators, building tools to automate quality checks, batch processing, productivity tracking, provider matching, and claims data conversion workflows.",
+          "Moved into the software development division, building healthcare applications with Java, VB6, .NET, SQL Server, and automation frameworks.",
+          "Modernized manual work allocation and QA processes by building systems with auto-assignment, tracking, reporting, and EDI/FTP integration capabilities.",
+        ],
+        technologies: ["Java", "VB6", ".NET", "SQL Server", "EDI", "FTP Integration"],
+      },
+    ],
+  },
+  {
+    company: "Setwin Institute · BDPS",
+    role: "Technical Instructor",
+    period: "~2000 – 2002",
+    context: "Setwin Institute (Hyderabad) and BDPS (Vijayawada); dates approximate.",
+    projects: [
+      {
+        title: "Programming & Computer Science Instruction",
+        role: "Technical Instructor",
+        bullets: [
+          "Taught C, C++, Java, data structures, and sorting/searching algorithms to student cohorts at Setwin Institute (Hyderabad) and BDPS (Vijayawada).",
+          "Built a foundation in core programming concepts and the ability to break down and explain complex technical ideas clearly — a skill that carried directly into later technical leadership and mentoring roles.",
+        ],
+        technologies: ["C", "C++", "Java", "Data Structures", "Algorithms"],
       },
     ],
   },
@@ -351,4 +461,5 @@ export const experience: ExperienceEntry[] = [
 export const education = {
   degree: "Master of Science, Data Science",
   school: "Manipal Academy of Higher Education, Karnataka, India",
+  note: "Started August 2023",
 };

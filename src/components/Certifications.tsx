@@ -33,6 +33,7 @@ export default function Certifications() {
             <div className="rounded-xl border border-border bg-surface p-4">
               <p className="text-sm text-heading font-medium">{education.degree}</p>
               <p className="text-xs text-text-dim mt-1">{education.school}</p>
+              {education.note && <p className="text-xs text-text-dim mt-1">{education.note}</p>}
             </div>
           </div>
         </div>

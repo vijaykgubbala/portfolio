@@ -135,10 +135,19 @@ export const skillGroups = [
 
 export const certifications = [
   { name: "Claude Code in Action", issuer: "Anthropic", date: "Apr 2026" },
-  { name: "IBM AI Developer Professional Certificate", issuer: "Coursera", date: "" },
-  { name: "Azure Solutions Architect Expert", issuer: "Microsoft Certified", date: "" },
-  { name: "TOGAF 9", issuer: "The Open Group", date: "Jul 2022" },
+  { name: "Machine Learning Capstone", issuer: "IBM", date: "Sep 2025" },
+  { name: "Probability & Statistics for Machine Learning & Data Science", issuer: "DeepLearning.AI", date: "Apr 2025" },
+  { name: "Understanding Research Methods", issuer: "University of London, SOAS University of London", date: "Apr 2025" },
+  { name: "IBM AI Developer Professional Certificate", issuer: "Coursera", date: "Jul 2024" },
   { name: "Okta Certified Professional", issuer: "Okta", date: "Dec 2023 – Dec 2025" },
+  { name: "Software AG Certified webMethods Integration Associate", issuer: "Software AG", date: "Jun 2021" },
+  { name: "Software AG Certified webMethods.io Integration Associate", issuer: "Software AG", date: "Jun 2021" },
+  { name: "Salesforce Certified Platform Developer I", issuer: "Salesforce", date: "Dec 2023" },
+  { name: "Salesforce Administrator and Programmer using App Builder", issuer: "Edureka", date: "Aug 2023" },
+  { name: "Microsoft Certified: Azure Administrator Associate", issuer: "Microsoft", date: "Jun 2023 – Jun 2025" },
+  { name: "TOGAF® Certification Program", issuer: "The Open Group", date: "Jul 2022" },
+  { name: "Microsoft Certified: Azure Solutions Architect Expert", issuer: "Microsoft", date: "Feb 2021 – Jun 2025" },
+  { name: "Certified ScrumMaster® (CSM®)", issuer: "Scrum Alliance", date: "Jun 2021 – Jun 2023" },
   {
     name: "Certificate of Appreciation — Guest Session on Locally-Hosted LLMs",
     issuer: "Kennesaw State University, College of Computing and Software Engineering",

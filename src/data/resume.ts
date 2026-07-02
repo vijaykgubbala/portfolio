@@ -235,7 +235,7 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
-    company: "Littelfuse Pvt Ltd",
+    company: "Littelfuse Operations India Pvt Ltd",
     role: "Application Architect",
     period: "Jul 2021 – Jun 2024",
     context: "Global electronics manufacturer (~$2B revenue); engaged as Application Architect across three concurrent enterprise initiatives",
@@ -367,10 +367,10 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
-    company: "Symphony Software",
+    company: "Symphony Software Pvt Ltd",
     role: "Team Lead",
-    period: "~2008 – 2010",
-    context: "Supported U.S.-based healthcare clients; dates approximate.",
+    period: "Jul 2010 – Jul 2013",
+    context: "Supported U.S.-based healthcare clients.",
     projects: [
       {
         title: "Health Assessment, Coaching & Chronic Care Management Platforms",
@@ -385,10 +385,10 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
-    company: "I&A International",
+    company: "I & A International Pvt Ltd",
     role: "Team Lead",
-    period: "~2007 – 2008",
-    context: "Legal process outsourcing (LPO) domain; dates approximate.",
+    period: "Nov 2008 – Jul 2010",
+    context: "Legal process outsourcing (LPO) domain.",
     projects: [
       {
         title: "Document Review Productivity & Case Workflow Automation",
@@ -404,8 +404,7 @@ export const experience: ExperienceEntry[] = [
   {
     company: "Coretree Pvt Ltd",
     role: "Software Developer / Team Lead",
-    period: "~2005 – 2007",
-    context: "Dates approximate.",
+    period: "Jan 2008 – Nov 2008",
     projects: [
       {
         title: "Healthcare & Insurance Platforms",
@@ -420,11 +419,11 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
-    company: "Zavata Pvt Ltd",
+    company: "Zavata India Pvt Ltd",
     role: "Team Lead → Software Developer",
-    period: "~2002 – 2005",
+    period: "Jun 2002 – Jan 2008",
     context:
-      "Healthcare technology; started in medical claims data processing before moving into automation leadership and software development. Dates approximate.",
+      "Healthcare technology; started in medical claims data processing before moving into automation leadership and software development.",
     projects: [
       {
         title: "Medical Claims Processing, Automation & Team Leadership",
@@ -442,8 +441,8 @@ export const experience: ExperienceEntry[] = [
   {
     company: "Setwin Institute · BDPS",
     role: "Technical Instructor",
-    period: "~2000 – 2002",
-    context: "Setwin Institute (Hyderabad) and BDPS (Vijayawada); dates approximate.",
+    period: "~2000 – Jun 2002",
+    context: "Setwin Institute (Hyderabad) and BDPS (Vijayawada); start date approximate.",
     projects: [
       {
         title: "Programming & Computer Science Instruction",

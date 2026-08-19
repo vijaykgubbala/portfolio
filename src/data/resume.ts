@@ -459,6 +459,16 @@ export const experience: ExperienceEntry[] = [
         ],
         technologies: ["Java", "VB6", ".NET", "ASP.NET", "C#", "SQL Server", "EDI X12 837", "MIS"],
       },
+      {
+        title: "Insurance Domain Application — Document-to-PDF Conversion",
+        role: "Java Developer",
+        bullets: [
+          "Worked as a Java developer for one year in the insurance domain, building on EJB (Enterprise Java Beans) with a JavaScript front end.",
+          "Solved a key technical challenge by integrating OpenOffice.org's document conversion libraries — researched its JAR files to identify and wire in the ones needed to convert any uploaded document into PDF.",
+          "Consistently delivered assigned tasks ahead of estimated timelines.",
+        ],
+        technologies: ["Java", "EJB", "JavaScript", "OpenOffice.org"],
+      },
     ],
   },
   {

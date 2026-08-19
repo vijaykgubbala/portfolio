@@ -441,17 +441,18 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: "Zavata India Pvt Ltd",
-    role: "Team Lead → Software Developer",
+    role: "Data Entry Operator → Team Lead → Software Developer",
     period: "Jun 2002 – Jan 2008",
     context:
-      "Healthcare technology; started in medical claims data processing before moving into automation leadership and software development.",
+      "Healthcare technology; started as a data entry operator in medical claims data processing before moving into automation leadership and software development.",
     projects: [
       {
         title: "Medical Claims Processing, Automation & Team Leadership",
         role: "Team Lead, Claims Data Processing",
         bullets: [
-          "Started in medical claims data processing for CMS-1500 and UB-04 forms; technical strength in SQL Server, Java, and VB6 led to rapid promotion into leadership and automation responsibilities.",
-          "Led a team of approximately 50 data entry operators, building tools to automate quality checks, batch processing, productivity tracking, provider matching, and claims data conversion workflows.",
+          "Started as a data entry operator in medical claims data processing for CMS-1500 and UB-04 forms for about six months.",
+          "Elevated to Team Lead within the data processing domain — about two years total before moving into software development — based on programming skills in Java and SQL Server, managing a team of approximately 50 members processing claims.",
+          "As Team Lead, built tools to automate quality checks, batch processing of claims, productivity tracking, and provider matching, initially as a Java developer before later expanding into VB6.",
           "Moved into the software development division, building healthcare applications with Java, VB6, .NET, SQL Server, and automation frameworks.",
           "Built a VB6-based Management Information System (MIS) for claims data processing, tracking, and reporting, with EDI X12 837 integration for claims file exchange.",
           "Built a separate claims processing system in ASP.NET, C#, and SQL Server featuring auto-assignment of claims to data entry agents and CTQ (Critical-to-Quality) checks — modernizing manual work allocation and QA processes.",

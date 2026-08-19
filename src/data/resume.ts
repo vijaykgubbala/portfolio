@@ -421,14 +421,21 @@ export const experience: ExperienceEntry[] = [
     period: "Jan 2008 – Nov 2008",
     projects: [
       {
-        title: "Healthcare & Insurance Platforms",
+        title: "Claims Processing System & Healthcare Platforms",
         role: "Software Developer / Team Lead",
         bullets: [
-          "Built online insurance purchase applications, claims processing tools, productivity management systems, and analytics platforms, combining hands-on development with team leadership.",
-          "Worked extensively with ASP.NET, C#, ADO.NET, SQL Server, WCF, T-SQL, PDF generation libraries, and enterprise reporting solutions.",
+          "Built a claims processing system on the same ASP.NET, C#, ADO.NET, SQL Server, WCF, T-SQL, and PDF generation stack used at Zavata, alongside productivity management systems and analytics platforms, combining hands-on development with team leadership.",
           "Gained deep experience in HIPAA-aware healthcare systems, operational automation, resource productivity tracking, and management information systems.",
         ],
-        technologies: ["ASP.NET", "C#", "ADO.NET", "SQL Server", "WCF", "T-SQL"],
+        technologies: ["ASP.NET", "C#", "ADO.NET", "SQL Server", "WCF", "T-SQL", "PDF Generation"],
+      },
+      {
+        title: "Global Benefits Group (GBG) — Online Travel Insurance Portal",
+        role: "Software Developer",
+        bullets: [
+          "Built an online insurance purchase portal for Global Benefits Group (GBG), a travel insurance provider, enabling users to browse and buy travel insurance policies online, using the same ASP.NET, C#, ADO.NET, and SQL Server stack.",
+        ],
+        technologies: ["ASP.NET", "C#", "ADO.NET", "SQL Server"],
       },
     ],
   },

@@ -134,6 +134,15 @@ export const skillGroups = [
 ];
 
 export const certifications = [
+  { name: "Python Project for AI and Application Development", issuer: "Coursera", date: "Jul 2024" },
+  { name: "Python for Data Science and AI", issuer: "Coursera", date: "Jun 2024" },
+  { name: "Generative AI: Prompt Engineering", issuer: "Coursera", date: "Jul 2024" },
+  { name: "Generative AI Essentials", issuer: "Coursera", date: "Jul 2024" },
+  { name: "Building Generative AI-Powered Applications with Python", issuer: "Coursera", date: "Jul 2024" },
+  { name: "AWS Certified AI Practitioner", issuer: "Amazon Web Services (AWS)", date: "Oct 2026 – Oct 2029" },
+  { name: "Claude Academy: Introduction to Claude Cowork", issuer: "Anthropic", date: "Sep 2026" },
+  { name: "Claude Academy: Claude Code 101", issuer: "Anthropic", date: "Sep 2026" },
+  { name: "Claude Academy: Claude 101", issuer: "Anthropic", date: "Sep 2026" },
   { name: "Claude Code in Action", issuer: "Anthropic", date: "Apr 2026" },
   { name: "Machine Learning Capstone", issuer: "IBM", date: "Sep 2025" },
   { name: "Probability & Statistics for Machine Learning & Data Science", issuer: "DeepLearning.AI", date: "Apr 2025" },

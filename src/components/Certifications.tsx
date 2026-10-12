@@ -30,11 +30,15 @@ export default function Certifications() {
             <h3 className="flex items-center gap-2 text-heading font-medium mb-5">
               <GraduationCap size={18} className="text-accent" /> Education
             </h3>
-            <div className="rounded-xl border border-border bg-surface p-4">
-              <p className="text-sm text-heading font-medium">{education.degree}</p>
-              <p className="text-xs text-text-dim mt-1">{education.school}</p>
-              {education.note && <p className="text-xs text-text-dim mt-1">{education.note}</p>}
-            </div>
+            <ul className="space-y-4">
+              {education.map((e) => (
+                <li key={e.degree} className="rounded-xl border border-border bg-surface p-4">
+                  <p className="text-sm text-heading font-medium">{e.degree}</p>
+                  <p className="text-xs text-text-dim mt-1">{e.school}</p>
+                  <p className="text-xs text-text-dim mt-1">{e.date}</p>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

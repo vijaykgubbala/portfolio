@@ -499,8 +499,15 @@ export const experience: ExperienceEntry[] = [
   },
 ];
 
-export const education = {
-  degree: "Master of Science, Data Science",
-  school: "Manipal Academy of Higher Education, Karnataka, India",
-  note: "Started August 2023",
-};
+export const education = [
+  {
+    degree: "Master of Science, Data Science",
+    school: "Manipal Academy of Higher Education, Karnataka, India",
+    date: "Aug 2023 – Oct 2025",
+  },
+  {
+    degree: "Bachelor of Science, Electronics",
+    school: "Acharya Nagarjuna University, Andhra Pradesh, India",
+    date: "Jun 1998",
+  },
+];

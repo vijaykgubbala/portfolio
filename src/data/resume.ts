@@ -134,6 +134,9 @@ export const skillGroups = [
 ];
 
 export const certifications = [
+  { name: "Claude Academy: Claude Code in action", issuer: "Anthropic", date: "Oct 2026" },
+  { name: "Claude Academy: Claude Platform 101", issuer: "Anthropic", date: "Oct 2026" },
+  { name: "Claude Academy: Introduction to Claude Tag", issuer: "Anthropic", date: "Oct 2026" },
   { name: "Python Project for AI and Application Development", issuer: "Coursera", date: "Jul 2024" },
   { name: "Python for Data Science and AI", issuer: "Coursera", date: "Jun 2024" },
   { name: "Generative AI: Prompt Engineering", issuer: "Coursera", date: "Jul 2024" },

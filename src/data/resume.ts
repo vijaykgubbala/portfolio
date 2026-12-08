@@ -3,8 +3,8 @@ export const profile = {
   title: "Application Architect · AI Engineer",
   tagline:
     "22 years modernizing .NET enterprise systems, now building production GenAI platforms. Creator of the AI-Driven Development Life Cycle (AIDLC).",
-  location: "Irving, TX, USA",
-  phone: "+1 470 404 4848",
+  location: "Hyderabad, India",
+  phone: "+91 988 535 7176",
   email: "happyvijay@gmail.com",
   linkedin: "https://www.linkedin.com/in/gvk1977",
 };
